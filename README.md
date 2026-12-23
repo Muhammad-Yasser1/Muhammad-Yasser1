@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">✨ First code: Sep 2016.<br><br>✨ First Job: April 2018 as a freelancer through Upwork, where I became a top-rated developer within 1 year.<br><br>📚 Currently exploring AI engineering and modern AI-powered development workflows.<br><br>🎯 Biggest Strength: I'm a knowledge lover who happens to be a fast learner too.<br><br>🎲 Things I like:<br>- Personal growth and self-improvement.<br>- Gaming.<br>- Gym and fitness.<br>- Rap and music.<br>- Reading.<br>- Filmmaking and cinematography.<br>- Bullying the bullies.</p>
+<p data-importer="text" align="left">✨ First code: Sep 2016.<br><br>✨ First Job: April 2018 as a freelancer through Upwork, where I became a top-rated developer within 1 year.<br><br>📚 Currently exploring AI engineering and modern AI-powered development workflows.<br><br>🎯 Biggest Strength: I'm a knowledge lover who happens to be a fast learner too.<br><br>🎲 Things I like:<br>- Personal growth and self-improvement.<br>- Gaming.<br>- Gym and fitness.<br>- Rap and music.<br>- Reading.<br>- Filmmaking and cinematography.</p>
 
 ###
 
